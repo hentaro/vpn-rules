@@ -3,7 +3,42 @@
   "rules": [
     {
       "domain_suffix": [
-        "ifconfig.me"
+        "vk.ru",
+        "vk.com",
+        "vkontakte.ru",
+        "mvk.com",
+        "vk.me",
+        "vk.cc",
+        "vk.link",
+        "vk.company",
+        "vk.design",
+        "vk.team",
+        "userapi.com",
+        "cdn-vk.ru",
+        "vk-cdn.net",
+        "vk-cdn.me",
+        "vkcache.com",
+        "vkcloud-static.ru",
+        "vk-portal.net",
+        "vkuser.net",
+        "vkusercdn.ru",
+        "vkuserphoto.ru",
+        "vkvideo.ru",
+        "vkuservideo.ru",
+        "vkuservideo.net",
+        "vkuservideo.com",
+        "vkuserlive.net",
+        "vklive.app",
+        "vkuseraudio.ru",
+        "vkuseraudio.net",
+        "vkuseraudio.com",
+        "vk-apps.com",
+        "vk-apps.ru",
+        "vkgo.app",
+        "vkmessenger.com",
+        "vkmessenger.app",
+        "vk-analytics.ru",
+        "mradx.net"
       ]
     }
   ]
